@@ -1,5 +1,19 @@
 <!-- buildlog insert -->
 
+[12/1/2026 4:08:48 PM UTC | Revision 5313 | stoker]
+
+[Improved] T-90M bright interior light changed to yellow
+
+[Improved] T-90M Sosna-U sight border increased by 10%
+
+[Improved] T-90M thermal filter adjustments
+
+[Improved] Target Recognition V2 now accounts for widget frame bounds
+
+[Fixed] T-90M main gun locking up when switching ammunition with another weapon selected
+
+
+
 [11/19/2026 3:43:53 AM UTC | Revision 5312 | stoker]
 
 [Other] Update Light interior prefabs from T90M
