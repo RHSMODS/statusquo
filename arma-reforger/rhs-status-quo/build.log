@@ -1,5 +1,17 @@
 <!-- buildlog insert -->
 
+[12/2/2026 12:40:59 PM UTC | Revision 5316 | stoker]
+
+[Added] K-16 added to vehicle catalog
+
+[Other] Fix RWCS_KORD.fbx
+
+[Other] Remove old prefabs from K-25
+
+[Other] Fix Colliders and meta references from build 5287.
+
+
+
 [12/1/2026 4:08:48 PM UTC | Revision 5313 | stoker]
 
 [Improved] T-90M bright interior light changed to yellow
