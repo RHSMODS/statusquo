@@ -17,3 +17,8 @@ The device also comes with a IR illuminator that enchances vision n very dark en
 ### Default Key Bindings
 
 Refer to [Default Key Bindings ](../../general-systems/default-key-binds.md)section.
+
+## Related pages
+
+* [AN/PVS-31](an-pvs-31.md)
+* [GPNVG-18](gpnvg-18.md)
