@@ -1,5 +1,11 @@
 <!-- buildlog insert -->
 
+[12/17/2026 10:34:23 PM UTC | Revision 5323 | stoker]
+
+[Other] Fix for an issue where the autoloader would jam after firing
+
+
+
 [12/17/2026 9:45:19 PM UTC | Revision 5322 | Soul_Assassin]
 
 [Fixed] Fixed blocked radio channel cycling
