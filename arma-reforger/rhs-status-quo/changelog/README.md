@@ -7,7 +7,125 @@ description: >-
 # Changelog
 
 <!-- reset point -->
-﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿<!-- changelog insert -->
+﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿<!-- changelog insert -->
+
+## 0.17.5320
+
+<!-- revision 5320 -->
+
+{% hint style="info" %}
+### **Release Meta Information**
+
+_<mark style="color:red;">Built from Revision:</mark>_ 5320
+
+_<mark style="color:red;">Date:</mark>_ Thursday, December 17, 2026
+
+_<mark style="color:red;">Revisions Since Last:</mark>_ 39 (5281)
+
+_<mark style="color:red;">Changes:</mark>_ 21 additions, 11 improvements, 10 fixes and 0 deletions.
+{% endhint %}
+
+
+##### Added
+
+
+[Added] Added Thor Covert Vest
+
+[Added] Added Ana Tactical Alpha (Atacs FG)
+
+[Added] Added Defender 2 vest
+
+[Added] Added Defender 2 vest with Ana Tactical Alpha rig
+
+[Added] AKM metal magazines with 57N231, 57N231 1989, 57N231U, 57T231P, 7N23 and 57BZ231 loads
+
+[Added] 7.62x39 versions of the 6P20, 6P44, DTK-1 and DTK-2 muzzle brakes
+
+[Added] Added SV-98
+
+[Added] T-90M added to vehicle catalog
+
+[Added] T-90M Autoloader
+
+[Added] T-90M Sosna-U / Kalina sights
+
+[Added] T-90M interactive PMF screens (PlaceHolder)
+
+[Added] RITA voice warning integration with APS, MWS, Hunter-Killer, and other T-90M systems
+
+[Added] New 125mm ammo models, cosmetic rounds and propellant charges ()
+
+[Added] Added USMC dump pouch
+
+[Added] Added radial menu functionality for the commander to deploy smoke screens.
+
+[Added] PKPAN system
+
+[Added] PMF system for the T90M’s Driver, Gunner, and Commander
+
+[Added] K-16 added to vehicle catalog
+
+[Added] Added GPNVG-18
+
+[Added] Added Fort Redut vest
+
+[Added] Added Ana Tactical Alpha (Black, Atacs FG)
+
+
+##### Improved
+
+
+[Improved] AK-103 and AK-104: muzzle slot accepts only 7.62x39 devices
+
+[Improved] ASC target box
+
+[Improved] Thermal gain and pixelation filters now configurable with zoom level
+
+[Improved] Turret stabilization can now cancel hull motion from firing (opt-in per vehicle)
+
+[Improved] New Component to simulate fake vehicle motion physics
+
+[Improved] Status indicators (hearing protection, weapon light/laser): new Insert / RB+D-pad right shortcut to hide and show them, with a brief hint; fixes [#1479](https://github.com/RHSMODS/statusquo/issues/1479)
+
+[Improved] Radial menu keybind hint now hides 10 seconds after it appears
+
+[Improved] T-90M bright interior light changed to yellow
+
+[Improved] T-90M Sosna-U sight border increased by 10%
+
+[Improved] T-90M thermal filter adjustments
+
+[Improved] Target Recognition V2 now accounts for widget frame bounds
+
+
+##### Fixed
+
+
+[Fixed] AKM metal magazine: own name and correct ammo type
+
+[Fixed] 6B46 double mesh ([#1474](https://github.com/RHSMODS/statusquo/issues/1474))
+
+[Fixed] Firing now detects APFSDS ammunition for sabot/fin particles
+
+[Fixed] Possible fix for player view getting stuck on MFD/PMF screens
+
+[Fixed] MFD/PMF screens now work on attached turrets
+
+[Fixed] T-90M ERA tiles were indestructible / side ERA stayed on the wreck
+
+[Fixed] Hunter-Killer marker leaking outside the Kalina lens / showing as a dot
+
+[Fixed] Crash with null muzzle in weapon recoil component
+
+[Fixed] Weapon lights and lasers: switch click is now 3D for other players, about 20 dB quieter (matches the vanilla fire mode switch) and no longer plays when a player with a light comes into range; fixes [#1480](https://github.com/RHSMODS/statusquo/issues/1480)
+
+[Fixed] T-90M main gun locking up when switching ammunition with another weapon selected
+
+
+##### Deleted
+
+
+
 
 ## 0.17.5281
 
