@@ -1,5 +1,11 @@
 <!-- buildlog insert -->
 
+[12/18/2026 12:28:29 AM UTC | Revision 5324 | stoker]
+
+[Other] Possible fix for tracked vehicle desync
+
+
+
 [12/17/2026 10:34:23 PM UTC | Revision 5323 | stoker]
 
 [Other] Fix for an issue where the autoloader would jam after firing
