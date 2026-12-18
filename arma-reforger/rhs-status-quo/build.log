@@ -1,5 +1,33 @@
 <!-- buildlog insert -->
 
+[12/18/2026 10:16:54 AM UTC | Revision 5326 | stoker]
+
+[Other] T-90M fixes and APS/Autoloader performance improvements
+
+[Other] Restrict autoloader interior animations to local vehicle occupants.
+
+[Other] Remove unnecessary idle frame processing and dedicated server cosmetic updates.
+
+[Other] Reduce ammunition polling frequency on unoccupied turrets.
+
+[Other] Suspend APS scanning on unoccupied vehicles with engines off and no active threats.
+
+[Other] Run hardkill and softkill processing only when required.
+
+[Other] Optimize laser warning detection and warning audio processing.
+
+[Other] Reduce neighboring APS launcher penalty from 30% to 15%.
+
+[Other] Fix Arena-M sensor repair interactions.
+
+[Other] Fix Hunter-Killer aiming and elevation handling.
+
+[Other] Fix laser range readouts and thermal sight display.
+
+[Other] Remove Workbench-only APS debug attributes causing dedicated server errors.
+
+
+
 [12/18/2026 12:39:10 AM UTC | Revision 5325 | stoker]
 
 [Other] Reduced processing cost for PKPAN and APS Soft/Hardkill
