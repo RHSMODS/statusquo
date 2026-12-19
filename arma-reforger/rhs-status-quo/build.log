@@ -1,5 +1,11 @@
 <!-- buildlog insert -->
 
+[12/19/2026 5:51:35 PM UTC | Revision 5335 | stoker]
+
+[Other] Fix for the K16 gunner getting stuck when entering the vehicle
+
+
+
 [12/19/2026 4:03:49 PM UTC | Revision 5334 | Cyborgmatt]
 
 [Fixed] APS, sensor and softkill authority checks failing on a dedicated server while a gunner or driver is seated
