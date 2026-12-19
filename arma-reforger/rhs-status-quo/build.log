@@ -1,5 +1,37 @@
 <!-- buildlog insert -->
 
+[12/19/2026 4:03:49 PM UTC | Revision 5334 | Cyborgmatt]
+
+[Fixed] APS, sensor and softkill authority checks failing on a dedicated server while a gunner or driver is seated
+
+[Fixed] Commander radial menu missing Hardkill, Softkill and Fire Smoke on dedicated server clients
+
+[Fixed] Hardkill and softkill toggles from the crew menu not reaching the server
+
+[Improved] Accept APS toggle and smoke launcher requests only from the vehicle's own crew
+
+[Improved] Reload hardkill launchers on the server only; switching the system back on no longer refills spent launchers
+
+[Improved] Scan only missiles in flight instead of every registered rocket on the map
+
+[Fixed] APS ignoring 9M119M Invar and SMAW Mk153 rockets
+
+[Added] RHS_MissileRegistrationComponent for rockets with no pick-up action or RHS seeker
+
+[Added] Register third-party missiles using RHS_GenericSeekerComponent with the APS
+
+[Improved] Limit PKPAN sensor module discovery to one attempt per sensor tick
+
+[Improved] Reject invalid (NaN or out of range) FCS solutions sent by clients
+
+[Fixed] Thermal filter staying on when the gunner dies during the vision mode blink
+
+[Fixed] Thermal gain keys staying active after leaving thermal mode
+
+[Other] Add missing missile registration script files
+
+
+
 [12/19/2026 12:23:47 AM UTC | Revision 5332 | stoker]
 
 [Other] Fix for APS ammunition (enables reloading and integration with PKPAN).
