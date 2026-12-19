@@ -1,5 +1,15 @@
 <!-- buildlog insert -->
 
+[12/19/2026 12:23:47 AM UTC | Revision 5332 | stoker]
+
+[Other] Fix for APS ammunition (enables reloading and integration with PKPAN).
+
+[Other] Fix for the PKPAN aiming solution.
+
+[Other] Fix for the thermal filter remaining active after a crew member’s death while in ADS
+
+
+
 [12/18/2026 6:55:26 PM UTC | Revision 5331 | Cyborgmatt]
 
 [Other] More script optimization
