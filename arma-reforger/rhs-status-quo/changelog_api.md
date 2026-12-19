@@ -7,7 +7,69 @@ description: >-
 # Changelog
 
 <!-- reset point -->
-﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿<!-- changelog insert -->
+﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿<!-- changelog insert -->
+
+## 0.17.5335
+
+<!-- revision 5335 -->
+
+{% hint style="info" %}
+### **Release Meta Information**
+
+_<mark style="color:red;">Built from Revision:</mark>_ 5335
+
+_<mark style="color:red;">Date:</mark>_ Saturday, December 19, 2026
+
+_<mark style="color:red;">Revisions Since Last:</mark>_ 15 (5320)
+
+_<mark style="color:red;">Changes:</mark>_ 2 additions, 5 improvements, 7 fixes and 0 deletions.
+{% endhint %}
+
+
+##### Added
+
+
+[Added] RHS_MissileRegistrationComponent for rockets with no pick-up action or RHS seeker
+
+[Added] Register third-party missiles using RHS_GenericSeekerComponent with the APS
+
+
+##### Improved
+
+
+[Improved] Accept APS toggle and smoke launcher requests only from the vehicle's own crew
+
+[Improved] Reload hardkill launchers on the server only; switching the system back on no longer refills spent launchers
+
+[Improved] Scan only missiles in flight instead of every registered rocket on the map
+
+[Improved] Limit PKPAN sensor module discovery to one attempt per sensor tick
+
+[Improved] Reject invalid (NaN or out of range) FCS solutions sent by clients
+
+
+##### Fixed
+
+
+[Fixed] Fixed blocked radio channel cycling
+
+[Fixed] APS, sensor and softkill authority checks failing on a dedicated server while a gunner or driver is seated
+
+[Fixed] Commander radial menu missing Hardkill, Softkill and Fire Smoke on dedicated server clients
+
+[Fixed] Hardkill and softkill toggles from the crew menu not reaching the server
+
+[Fixed] APS ignoring 9M119M Invar and SMAW Mk153 rockets
+
+[Fixed] Thermal filter staying on when the gunner dies during the vision mode blink
+
+[Fixed] Thermal gain keys staying active after leaving thermal mode
+
+
+##### Deleted
+
+
+
 
 ## 0.17.5320
 
