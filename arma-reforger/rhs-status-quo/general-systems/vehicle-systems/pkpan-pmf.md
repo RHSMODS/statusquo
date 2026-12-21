@@ -6,7 +6,7 @@ Introduced in **0.17**
 
 The PKPAN PMF is the T-90M commander's touchscreen. It brings together the tactical map, the vehicle status, the target manager, the indirect fire computer and the active protection panel.
 
-<figure><img src="https://i.imgur.com/T5QWwhl.png" alt="PKPAN boot"><figcaption><p>PKPAN boot</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/pkpan-pmf-boot-screen.png" alt="PKPAN PMF boot screen"><figcaption><p>PKPAN PMF boot screen</p></figcaption></figure>
 
 {% hint style="warning" %}
 The PKPAN PMF is **not** the PKPAN sight. The sight is the commander's 2D sight. See [PKPAN Sight](pkpan-commander-sight.md).
@@ -101,7 +101,7 @@ Clicking the map with the flag tool, or **Add** in the target manager, opens the
 
 ### Status window
 
-<figure><img src="https://i.imgur.com/EFSB15n.png" alt="Status window"><figcaption><p>Status window</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/pkpan-pmf-status-window.png" alt="Equipment status window"><figcaption><p>Equipment status window</p></figcaption></figure>
 
 The **Equipment status** window has two pages, chosen under **Function**:
 
@@ -134,7 +134,7 @@ The **BTVT** button on the screen also opens and closes this window.
 
 ### Target manager
 
-<figure><img src="https://i.imgur.com/IjaLLTj.png" alt="Target manager"><figcaption><p>Target manager</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/pkpan-pmf-target-manager.png" alt="Target management window"><figcaption><p>Target management window</p></figcaption></figure>
 
 The **Target management** window lists your targets and markers with number, name, kind, coordinates, creation time and range. Click a row to select a target.
 
@@ -159,7 +159,7 @@ In the kind column, **[A]** marks targets visible only to armor.
 
 ### Indirect fire computer
 
-<figure><img src="https://i.imgur.com/m0Cp8eA.png" alt="Fire solution"><figcaption><p>Fire solution</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/pkpan-pmf-fire-solution.png" alt="Fire solution window with an ammunition error"><figcaption><p>Fire solution window with an ammunition error</p></figcaption></figure>
 
 The **Fire solution** window computes an indirect shot of the main gun at the selected target, with the loaded ammunition:
 
@@ -186,7 +186,7 @@ With a valid solution, **Aim** turns the gun to the computed azimuth and elevati
 
 ### Active protection panel
 
-<figure><img src="https://i.imgur.com/crXhZt4.png" alt="APS panel"><figcaption><p>APS panel</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/pkpan-pmf-aps-panel.png" alt="Active protection window"><figcaption><p>Active protection window</p></figcaption></figure>
 
 The **Active protection** window shows the state of the [Active Protection System](active-protection-system.md):
 
@@ -197,7 +197,7 @@ The **Active protection** window shows the state of the [Active Protection Syste
 
 ### Settings
 
-<figure><img src="https://i.imgur.com/eMCMW5B.png" alt="Settings"><figcaption><p>Settings</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/pkpan-pmf-settings.png" alt="Settings window"><figcaption><p>Settings window</p></figcaption></figure>
 
 | Option | What it does |
 | --- | --- |
