@@ -38,3 +38,4 @@ As of version 0.3.951 item added to your inventory using the **RHS Extended Inve
 ## Related pages
 
 * [Strobe Devices](strobe-devices.md)
+* [Vehicle Radial Menu](vehicle-systems/vehicle-radial-menu.md)

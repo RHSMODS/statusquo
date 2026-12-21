@@ -37,6 +37,13 @@ The item is available in these versions:
 * VPK-7829 'Bumerang' (Expo camo)
 * VPK-7829 'Bumerang' (Tan)
 
+## Related pages
+
+* [Vehicle Radial Menu](../../general-systems/vehicle-systems/vehicle-radial-menu.md)
+* [Vehicle Sights and Thermal Vision](../../general-systems/vehicle-systems/vehicle-sights-and-thermal-vision.md)
+* [Fire Suppression](../../general-systems/vehicle-systems/fire-suppression.md)
+* [Engine Smoke System (ESS)](../../general-systems/vehicle-systems/engine-smoke-system.md)
+
 ## Prefabs
 
 {% hint style="info" %}

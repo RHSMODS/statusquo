@@ -57,6 +57,8 @@ Keys for the Vector 21 and PDU-4 binocular rangefinders. See [Vector 21](../bluf
 
 ### Vehicles
 
+See [Vehicle Systems](vehicle-systems/README.md) for the procedures.
+
 | Label | Keyboard | Gamepad | Description |
 | --- | --- | --- | --- |
 | Toggle turret stabilization | **`Space`** | Hold **`RB`** + **`A`** | Turns the turret stabilization on or off. |

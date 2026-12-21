@@ -144,6 +144,6 @@ This may sound like a tab with other apps but it actually leads to system deskto
 
 Not much is active here. Perhaps later you will be able to find more useful stuff or maybe even games here. In order to go back to PMF subsystem, open `ПМФ_5.0_Ж12.exe`.
 
+## Related pages
 
-
-##
+* [PKPAN PMF (Commander Screen)](vehicle-systems/pkpan-pmf.md)
