@@ -1,5 +1,45 @@
 <!-- buildlog insert -->
 
+[12/26/2026 8:55:13 PM UTC | Revision 5339 | stoker]
+
+[Added] T-90M cook-off system
+
+[Added] T-90M RITA fire warnings for engine and combat compartments
+
+[Added] T-90M missing commander hatch animation
+
+[Added] T-90M cable material on the turret model
+
+[Added] T-14 autoloader with 22-round carousel
+
+[Added] T-14 FCS for gunner and commander
+
+[Added] Switch between neighbouring triplexes by looking left or right with mouse (T-90M and T-14)
+
+[Improved] T-14 rounds now load one by one by type (replaces old belt resupply)
+
+[Improved] T-14 gunner and commander sights moved to dedicated camera bones and commander sight stabilization updated
+
+[Improved] T-14 skid steering retuned
+
+[Improved] T-90M suspension damping increased
+
+[Fixed] T-90M fire extinguisher discharging after crew death
+
+[Fixed] T-90M hatches out of sync with crew animations
+
+[Fixed] T-90M PKPAN aim orders not reaching the gunner
+
+[Fixed] Tanks staying out of sync with the server after a collision
+
+[Fixed] Antenna, slat armour, and turret sway playing only for the seated player
+
+[Fixed] Autoloader refusing to load the gun again after the last round was fired
+
+[Fixed] Commander cupola stabilization using the wrong reference frame
+
+
+
 [12/23/2026 4:13:32 PM UTC | Revision 5338 | Cyborgmatt]
 
 [Fixed] SV-98 materials
