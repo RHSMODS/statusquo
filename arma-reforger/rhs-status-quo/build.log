@@ -1,5 +1,27 @@
 <!-- buildlog insert -->
 
+[12/28/2026 7:27:48 PM UTC | Revision 5342 | stoker]
+
+[Added] Kurganets-25: rearm points on both hull sides
+
+[Other] Kurganets-25: spare 30mm AP and HE boxes in the 30mm version
+
+[Other] Own magazine well for the 57mm cannon
+
+[Other] Kurganets-25: 57mm and 30mm reload takes 10 seconds (30mm also on K-17 Epoch)
+
+[Other] Kurganets-25: larger trunk capacity, no 57mm boxes in the Kord version
+
+[Other] Kurganets-25: gunner could not reload an empty gun with reload button
+
+[Other] Kurganets-25: wrong rearm actions on the 57mm and Kord turrets
+
+[Other] Turret guns stayed dead after a rearm when fired empty
+
+[Other] Script error when a turret gunner opened the inventory
+
+
+
 [12/28/2026 3:13:57 PM UTC | Revision 5341 | stoker]
 
 [Added] Kurganets-25 added to vehicle catalog (4 variants: 30 mm, 57 mm, 12.7 mm, and unarmed)
