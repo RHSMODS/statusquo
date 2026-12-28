@@ -1,5 +1,49 @@
 <!-- buildlog insert -->
 
+[12/28/2026 3:13:57 PM UTC | Revision 5341 | stoker]
+
+[Added] Kurganets-25 added to vehicle catalog (4 variants: 30 mm, 57 mm, 12.7 mm, and unarmed)
+
+[Added] Kurganets-25 animations
+
+[Added] Kurganets-25 commander seat (57 mm and 30 mm variants)
+
+[Added] Kurganets-25 touchscreen MFD/PMF panels with damage and APS pages
+
+[Added] Guided missile launcher system rework
+
+[Added] T-90M PKPAN map now displays allied laser designation markers
+
+[Improved] Kurganets-25 hull, turret, and ERA armor values reworked
+
+[Improved] APS enabled on all Kurganets-25 variants
+
+[Improved] Kurganets-25 suspension damping increased and hull leveled
+
+[Improved] Bulat system moved to the new launcher with 8-missile capacity
+
+[Improved] T-90M Invar missile now uses its own tandem warhead and increased flight speed
+
+[Improved] Guided missile scripts optimized
+
+[Fixed] T-90M side hull armor allowing 30 mm AP penetration
+
+[Fixed] Kurganets-25 fire extinguisher activating after crew death
+
+[Fixed] Kurganets-25 door, ramp, and hatch colliders not following animations
+
+[Fixed] Kurganets-25 Kord machine gunner getting stuck outside the vehicle
+
+[Fixed] Kurganets-25 fuel tanks and gearbox not taking direct damage
+
+[Fixed] Kurganets-25 automatic smoke deployment not working on 57 mm and Kord variants
+
+[Fixed] Kurganets-25 right track visual issue
+
+[Fixed] Kurganets-25 driver unable to operate lights
+
+
+
 [12/26/2026 8:55:13 PM UTC | Revision 5339 | stoker]
 
 [Added] T-90M cook-off system
