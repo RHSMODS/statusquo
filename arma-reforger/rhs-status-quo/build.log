@@ -1,5 +1,29 @@
 <!-- buildlog insert -->
 
+[12/31/2026 3:52:53 PM UTC | Revision 5343 | Soul_Assassin]
+
+[Added] G33 magnifier, standard and low mount, in black and tan (FDE)
+
+[Added] G33 flips in and out when using standard switch sights capability, and can be flipped in weapon inspection
+
+[Added] G33 shows the reticle, color and brightness of the sight in front of it
+
+[Added] Separate magnifier slot on M4A1 family, HK416A5, M27 IAR, M40, SV-98, railed AK-74M/100/200 series, AKM, AKS-74UN and AN-94, M240, and railed PKM, PKP, RPK-74M and RPK-74N
+
+[Added] Magnifier compatibility flag for sights: G33 only fits an empty rail or a compatible red dot or holographic sight
+
+[Added] Red dots and holographic sights move forward automatically to make room for the magnifier
+
+[Improved] Sights can slide further forward on M27 IAR and SV-98
+
+[Improved] Optic slot now shown in weapon inspection on railed PKP, RPK-74M and RPK-74N
+
+[Fixed] Optic sliding not synchronized in multiplayer on AKS-74UN with B-33 rail and PKP with B-51 rail
+
+[Fixed] Missing optic slide limits on AKS-74UN with B-33 rail and B-11 handguard
+
+
+
 [12/28/2026 7:27:48 PM UTC | Revision 5342 | stoker]
 
 [Added] Kurganets-25: rearm points on both hull sides
