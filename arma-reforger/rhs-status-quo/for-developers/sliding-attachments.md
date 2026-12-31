@@ -64,3 +64,7 @@ Keep all properties as shown except for two important ones:
 {% hint style="info" %}
 If you have a sight that implements **SCR\_CollimatorSightsComponent** dont forget to switch this class to **RHS\_CollimatorSightsComponent.**
 {% endhint %}
+
+## Related pages
+
+* [Weapon Sights and Magnifiers](weapon-sights-and-magnifiers.md): set up sights, and add a magnifier slot to a weapon.
