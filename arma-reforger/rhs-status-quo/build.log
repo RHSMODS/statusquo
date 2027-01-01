@@ -1,5 +1,23 @@
 <!-- buildlog insert -->
 
+[1/1/2027 10:12:14 PM UTC | Revision 5346 | Soul_Assassin]
+
+[Added] MSV rifle squad as passengers for Kurganets-25, K-17, K-16 and AFRF BTR-70
+
+[Added] Game master passenger option for Kurganets-25, K-17 Epoch and K-17 Berezok
+
+[Improved] K-17, 2S1 and AFRF BTR-70 now spawn with MSV crewmen
+
+[Improved] Game master crew option now includes the driver on T-14, Kurganets-25, 2S1 and K-17
+
+[Improved] Crew and passenger AI cost matches the real number of soldiers on T-90M, T-14, Kurganets-25, K-17, K-16 and AFRF BTR-70
+
+[Fixed] K-17, K-16 and 2S1 spawning without a driver
+
+[Fixed] T-90M offering a passenger option without passenger seats
+
+
+
 [1/1/2027 6:00:38 PM UTC | Revision 5345 | Soul_Assassin]
 
 [Fixed] T-90M missing from the AFRF vehicles in the game master (was listed under USSR)
