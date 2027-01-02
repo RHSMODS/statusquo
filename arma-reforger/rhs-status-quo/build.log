@@ -1,5 +1,51 @@
 <!-- buildlog insert -->
 
+[1/2/2027 11:09:37 AM UTC | Revision 5348 | Soul_Assassin]
+
+[Added] Soft armor protection for JPC, AA-A18, 6B46, Shaw ARC V2, TV-102, TV-110, TV-115, TV-119, TV-150, Redut T5 and ARS shoulder protection; fixes #1373
+
+[Added] Light lens protection for all eyewear (Gascan, 6B50, ESS Crossbow, NPP Kondor, NPP Strelok), bullets still reach the head
+
+[Added] Ground model for 6B50 goggles
+
+[Added] LODs for Redut T5
+
+[Added] Translated names for neck, shoulder, groin, hip and other additional armor
+
+[Improved] MSV Gen II, 6B23 with 6Sh117 and Thor now use the standard 5 mm soft aramid
+
+[Fixed] Armor plates ignored by bullets after they penetrated the soft armor; fixes #1466, fixes #1481
+
+[Fixed] Neck, shoulder, groin and other additional armor not stopping bullets when worn; fixes #1425, fixes #1426
+
+[Fixed] Side plates not stopping bullets; fixes #1117
+
+[Fixed] Redut vests protection not following the body; fixes #1486
+
+[Fixed] Defender-2 protection misplaced and wrongly scaled; fixes #1484
+
+[Fixed] Thor protection not following the body; fixes #1483
+
+[Fixed] KBS vest and additional armor protection not following the body; fixes #1465
+
+[Fixed] 6B48 giving no protection when worn; fixes #1356
+
+[Fixed] TV-102 neck and Shaw groin protection not following the body
+
+[Fixed] ECH high-cut helmet giving no protection
+
+[Fixed] MICH 2000, TBH3A low-cut and LShZ 1+ helmets protection not following the head
+
+[Fixed] Gascan and 6B50 eyewear having no working collider when worn
+
+[Fixed] Ground 6B50 goggles floating above the ground
+
+[Fixed] Ground 6B48 missing a collider
+
+[Other] Fixed buggy rename
+
+
+
 [1/1/2027 10:12:14 PM UTC | Revision 5346 | Soul_Assassin]
 
 [Added] MSV rifle squad as passengers for Kurganets-25, K-17, K-16 and AFRF BTR-70
